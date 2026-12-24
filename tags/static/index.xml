@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Static on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/static/</link>
+    <link>https://malys.github.io/tags/static/</link>
     <description>Recent content in Static on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/static/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/static/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>OIDC for static resources</title>
-      <link>./blog/protected-static-resources/</link>
+      <link>https://malys.github.io/blog/protected-static-resources/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>./blog/protected-static-resources/</guid>
-      <description>&lt;p&gt;OIDC for static resources&lt;/p&gt;&#xA;&lt;h2 id=&#34;oidc-for-static-resources&#34;&gt;OIDC for static resources&lt;/h2&gt;&#xA;&lt;h3 id=&#34;use-case&#34;&gt;Use case&lt;/h3&gt;&#xA;&lt;img class=&#34;special-img-class&#34; style=&#34;width:40%&#34; src=&#34;./images/ConsumeProtectedStaticResourceUC.png&#34; /&gt;&#xA;&lt;p&gt;SPA consummes Rest API in the &lt;strong&gt;same business domain&lt;/strong&gt;.&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/protected-static-resources/</guid>
+      <description>&lt;p&gt;OIDC for static resources&lt;/p&gt;&#xA;&lt;h2 id=&#34;oidc-for-static-resources&#34;&gt;OIDC for static resources&lt;/h2&gt;&#xA;&lt;h3 id=&#34;use-case&#34;&gt;Use case&lt;/h3&gt;&#xA;&lt;img class=&#34;special-img-class&#34; style=&#34;width:40%&#34; src=&#34;https://malys.github.io/images/ConsumeProtectedStaticResourceUC.png&#34; /&gt;&#xA;&lt;p&gt;SPA consummes Rest API in the &lt;strong&gt;same business domain&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Customer has been authenticated in SPA using &lt;em&gt;authorization code flow&lt;/em&gt;. SPA sends AJAX queries with a bearer token to consume REST API.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

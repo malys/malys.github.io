@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Architecture on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/architecture/</link>
+    <link>https://malys.github.io/tags/architecture/</link>
     <description>Recent content in Architecture on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Fri, 07 May 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/architecture/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/architecture/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Architecture diagram as code</title>
-      <link>./blog/plantuml-diagram/</link>
+      <link>https://malys.github.io/blog/plantuml-diagram/</link>
       <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
-      <guid>./blog/plantuml-diagram/</guid>
-      <description>&lt;p&gt;For many years, I use Plantuml to create architecture and other kind of diagram. I will the reason of this.&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/plantuml-diagram/</guid>
+      <description>&lt;p&gt;For many years, I use Plantuml to create architecture and other kind of diagram. I will the reason of this.&lt;/p&gt;&#xA;&lt;h2 id=&#34;pros-and-cons&#34;&gt;Pros and Cons&lt;/h2&gt;&#xA;&lt;p&gt;Pros:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Plantuml is a DSL (Domain Specific Language) for diagrams that means that you can manage your diagrams as a code:&#xA;&lt;ul&gt;&#xA;&lt;li&gt;using GIT for versioning and sharing&lt;/li&gt;&#xA;&lt;li&gt;creating automation to generate easily diagrams (see my project &lt;a href=&#34;https://github.com/malys/krepresentation&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;KRepresentation&lt;/a&gt; to describe graphically Keycloak configuration)&lt;/li&gt;&#xA;&lt;li&gt;creating snippets&lt;/li&gt;&#xA;&lt;li&gt;reuse of code&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;Plantuml supports many kind of diagrams (C4, uml, components, mindmap &amp;hellip;)&lt;/li&gt;&#xA;&lt;li&gt;VSCode extension is very fine&lt;/li&gt;&#xA;&lt;li&gt;Large community to share and find example of use&#xA;&lt;ul&gt;&#xA;&lt;li&gt;to create library (aws, GCP, &amp;hellip;) of components&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Cons:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

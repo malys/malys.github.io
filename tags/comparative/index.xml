@@ -2,32 +2,32 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Comparative on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/comparative/</link>
+    <link>https://malys.github.io/tags/comparative/</link>
     <description>Recent content in Comparative on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Thu, 10 Oct 2019 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/comparative/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/comparative/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>JVM</title>
-      <link>./blog/jvm/</link>
+      <link>https://malys.github.io/blog/jvm/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/jvm/</guid>
+      <guid>https://malys.github.io/blog/jvm/</guid>
       <description>&lt;p&gt;Compare different JVM to improve container performance.&lt;/p&gt;&#xA;&lt;h2 id=&#34;state-of-play&#34;&gt;State of play&lt;/h2&gt;&#xA;&lt;p&gt;We will focus on OpenJDK because it&amp;rsquo;s the reference  for JDK, it&amp;rsquo;s an open project and many companies are contributors (Oracle, RedHat, &amp;hellip;).&lt;/p&gt;</description>
     </item>
     <item>
       <title>Native Java frameworks</title>
-      <link>./blog/native-java-frameworks/</link>
+      <link>https://malys.github.io/blog/native-java-frameworks/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/native-java-frameworks/</guid>
-      <description>&lt;p&gt;Compare different Java framework to generate native application.&lt;/p&gt;&#xA;&lt;h2 id=&#34;native&#34;&gt;Native&lt;/h2&gt;&#xA;&lt;p&gt;Static executable provides best performance on runtime because it&amp;rsquo;s compiled for a specific platform.&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/native-java-frameworks/</guid>
+      <description>&lt;p&gt;Compare different Java framework to generate native application.&lt;/p&gt;&#xA;&lt;h2 id=&#34;native&#34;&gt;Native&lt;/h2&gt;&#xA;&lt;p&gt;Static executable provides best performance on runtime because it&amp;rsquo;s compiled for a specific platform.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://img.stackshare.io/stack/443157/m1edT_tX_400x400.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;With Golang, it&amp;rsquo;s possible to generate a minimalist executable. This solution is perfect for  architectures based on  microservices or functions.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Microcontainer distributions</title>
-      <link>./blog/microcontainer-distributions/</link>
+      <link>https://malys.github.io/blog/microcontainer-distributions/</link>
       <pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/microcontainer-distributions/</guid>
-      <description>&lt;p&gt;Container must include minimal dependencies to run Java application (microservice or legacy application).&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/microcontainer-distributions/</guid>
+      <description>&lt;p&gt;Container must include minimal dependencies to run Java application (microservice or legacy application).&lt;/p&gt;&#xA;&lt;h2 id=&#34;sizing&#34;&gt;Sizing&lt;/h2&gt;&#xA;&lt;p&gt;Creating a minimalist image will decrease size and improve performance to download it. It will also limit disk storage on docker registry and docker host (Layer duplication, automatic pull of base image).&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

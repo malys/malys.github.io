@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Authorization on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/authorization/</link>
+    <link>https://malys.github.io/tags/authorization/</link>
     <description>Recent content in Authorization on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Thu, 08 Apr 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/authorization/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/authorization/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>SAML 2.0 Overview</title>
-      <link>./blog/saml20/</link>
+      <link>https://malys.github.io/blog/saml20/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./blog/saml20/</guid>
+      <guid>https://malys.github.io/blog/saml20/</guid>
       <description>&lt;p&gt;SAML 2.0 presentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;slides&#34;&gt;Slides&lt;/h2&gt;&#xA;&lt;div class=&#34;shortcode-iframe-wrapper&#34;&gt;&#xA;    &lt;iframe  class=&#34;shortcode-iframe&#34;  style=&#34;border: 0; width: 100%; height: 600px;&#34; src=&#34;https://malys.github.io/saml20-slides/#/&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;</description>
     </item>
     <item>
       <title>Keycloak for advanced developers</title>
-      <link>./blog/keycloak-for-advanced-developers/</link>
+      <link>https://malys.github.io/blog/keycloak-for-advanced-developers/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/keycloak-for-advanced-developers/</guid>
+      <guid>https://malys.github.io/blog/keycloak-for-advanced-developers/</guid>
       <description>&lt;p&gt;Keycloak / OIDC presentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;slides&#34;&gt;Slides&lt;/h2&gt;&#xA;&lt;div class=&#34;shortcode-iframe-wrapper&#34;&gt;&#xA;    &lt;iframe  class=&#34;shortcode-iframe&#34;  style=&#34;border: 0; width: 100%; height: 600px;&#34; src=&#34;https://malys.github.io/keycloak-slides/#/&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;</description>
     </item>
   </channel>

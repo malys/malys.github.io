@@ -2,45 +2,45 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Keycloak on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/keycloak/</link>
+    <link>https://malys.github.io/tags/keycloak/</link>
     <description>Recent content in Keycloak on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/keycloak/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/keycloak/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>OIDC for static resources</title>
-      <link>./blog/protected-static-resources/</link>
+      <link>https://malys.github.io/blog/protected-static-resources/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>./blog/protected-static-resources/</guid>
-      <description>&lt;p&gt;OIDC for static resources&lt;/p&gt;&#xA;&lt;h2 id=&#34;oidc-for-static-resources&#34;&gt;OIDC for static resources&lt;/h2&gt;&#xA;&lt;h3 id=&#34;use-case&#34;&gt;Use case&lt;/h3&gt;&#xA;&lt;img class=&#34;special-img-class&#34; style=&#34;width:40%&#34; src=&#34;./images/ConsumeProtectedStaticResourceUC.png&#34; /&gt;&#xA;&lt;p&gt;SPA consummes Rest API in the &lt;strong&gt;same business domain&lt;/strong&gt;.&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/protected-static-resources/</guid>
+      <description>&lt;p&gt;OIDC for static resources&lt;/p&gt;&#xA;&lt;h2 id=&#34;oidc-for-static-resources&#34;&gt;OIDC for static resources&lt;/h2&gt;&#xA;&lt;h3 id=&#34;use-case&#34;&gt;Use case&lt;/h3&gt;&#xA;&lt;img class=&#34;special-img-class&#34; style=&#34;width:40%&#34; src=&#34;https://malys.github.io/images/ConsumeProtectedStaticResourceUC.png&#34; /&gt;&#xA;&lt;p&gt;SPA consummes Rest API in the &lt;strong&gt;same business domain&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Customer has been authenticated in SPA using &lt;em&gt;authorization code flow&lt;/em&gt;. SPA sends AJAX queries with a bearer token to consume REST API.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Chrome SameSite feature</title>
-      <link>./blog/samesite/</link>
+      <link>https://malys.github.io/blog/samesite/</link>
       <pubDate>Mon, 12 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./blog/samesite/</guid>
-      <description>&lt;p&gt;Google Chrome: Same-site&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-samesite-&#34;&gt;What is SameSite ?&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://blog.heroku.com/chrome-changes-samesite-cookie&#34;&gt;Heroku blog&lt;/a&gt; explains very well this feature.&lt;/p&gt;</description>
+      <guid>https://malys.github.io/blog/samesite/</guid>
+      <description>&lt;p&gt;Google Chrome: Same-site&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-is-samesite-&#34;&gt;What is SameSite ?&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://blog.heroku.com/chrome-changes-samesite-cookie&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Heroku blog&lt;/a&gt; explains very well this feature.&lt;/p&gt;&#xA;&lt;p&gt;Google provides also a webpage with last &lt;a href=&#34;https://www.chromium.org/updates/same-site&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SameSite updates&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;use-cases&#34;&gt;Use cases&lt;/h2&gt;&#xA;&lt;h3 id=&#34;iframehttpswebdevsamesite-cookie-recipescontent-within-an-lessiframegreater&#34;&gt;&lt;a href=&#34;https://web.dev/samesite-cookie-recipes/#content-within-an-lessiframegreater&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;IFrame&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;h3 id=&#34;post-datahttpswebdevsamesite-cookie-recipes22unsafe22-requests-across-sites&#34;&gt;&lt;a href=&#34;https://web.dev/samesite-cookie-recipes/#%22unsafe%22-requests-across-sites&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;POST data&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;h3 id=&#34;authentication&#34;&gt;Authentication&lt;/h3&gt;&#xA;&lt;p&gt;Authentication is an sub-usecase of both and it&amp;rsquo;s described in this &lt;a href=&#34;https://auth0.com/blog/browser-behavior-changes-what-developers-need-to-know/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Auth0 blog post&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>SAML 2.0 Overview</title>
-      <link>./blog/saml20/</link>
+      <link>https://malys.github.io/blog/saml20/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./blog/saml20/</guid>
+      <guid>https://malys.github.io/blog/saml20/</guid>
       <description>&lt;p&gt;SAML 2.0 presentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;slides&#34;&gt;Slides&lt;/h2&gt;&#xA;&lt;div class=&#34;shortcode-iframe-wrapper&#34;&gt;&#xA;    &lt;iframe  class=&#34;shortcode-iframe&#34;  style=&#34;border: 0; width: 100%; height: 600px;&#34; src=&#34;https://malys.github.io/saml20-slides/#/&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;</description>
     </item>
     <item>
       <title>JVM</title>
-      <link>./blog/jvm/</link>
+      <link>https://malys.github.io/blog/jvm/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/jvm/</guid>
+      <guid>https://malys.github.io/blog/jvm/</guid>
       <description>&lt;p&gt;Compare different JVM to improve container performance.&lt;/p&gt;&#xA;&lt;h2 id=&#34;state-of-play&#34;&gt;State of play&lt;/h2&gt;&#xA;&lt;p&gt;We will focus on OpenJDK because it&amp;rsquo;s the reference  for JDK, it&amp;rsquo;s an open project and many companies are contributors (Oracle, RedHat, &amp;hellip;).&lt;/p&gt;</description>
     </item>
     <item>
       <title>Keycloak for advanced developers</title>
-      <link>./blog/keycloak-for-advanced-developers/</link>
+      <link>https://malys.github.io/blog/keycloak-for-advanced-developers/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>./blog/keycloak-for-advanced-developers/</guid>
+      <guid>https://malys.github.io/blog/keycloak-for-advanced-developers/</guid>
       <description>&lt;p&gt;Keycloak / OIDC presentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;slides&#34;&gt;Slides&lt;/h2&gt;&#xA;&lt;div class=&#34;shortcode-iframe-wrapper&#34;&gt;&#xA;    &lt;iframe  class=&#34;shortcode-iframe&#34;  style=&#34;border: 0; width: 100%; height: 600px;&#34; src=&#34;https://malys.github.io/keycloak-slides/#/&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;</description>
     </item>
   </channel>

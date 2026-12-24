@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>À propos on Malys | Architecte logiciel &amp; bâtisseur open source</title>
-    <link>./fr/about/</link>
+    <link>https://malys.github.io/fr/about/</link>
     <description>Recent content in À propos on Malys | Architecte logiciel &amp; bâtisseur open source</description>
     <generator>Hugo</generator>
-    <language>fr-fr</language>
-    <atom:link href="./fr/about/index.xml" rel="self" type="application/rss+xml" />
+    <language>fr-FR</language>
+    <atom:link href="https://malys.github.io/fr/about/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

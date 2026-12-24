@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malys.github.io/sitemap.xml

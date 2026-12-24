@@ -2,248 +2,248 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Malys | Software Architect &amp; Open Source Builder</title>
-    <link>./tags/</link>
+    <link>https://malys.github.io/tags/</link>
     <description>Recent content in Tags on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="./tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://malys.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Image</title>
-      <link>./tags/image/</link>
+      <link>https://malys.github.io/tags/image/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/image/</guid>
+      <guid>https://malys.github.io/tags/image/</guid>
       <description></description>
     </item>
     <item>
       <title>Keycloak</title>
-      <link>./tags/keycloak/</link>
+      <link>https://malys.github.io/tags/keycloak/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/keycloak/</guid>
+      <guid>https://malys.github.io/tags/keycloak/</guid>
       <description></description>
     </item>
     <item>
       <title>Static</title>
-      <link>./tags/static/</link>
+      <link>https://malys.github.io/tags/static/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/static/</guid>
+      <guid>https://malys.github.io/tags/static/</guid>
       <description></description>
     </item>
     <item>
       <title>Architecture</title>
-      <link>./tags/architecture/</link>
+      <link>https://malys.github.io/tags/architecture/</link>
       <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
-      <guid>./tags/architecture/</guid>
+      <guid>https://malys.github.io/tags/architecture/</guid>
       <description></description>
     </item>
     <item>
       <title>Plantuml</title>
-      <link>./tags/plantuml/</link>
+      <link>https://malys.github.io/tags/plantuml/</link>
       <pubDate>Tue, 07 May 2024 00:00:00 +0000</pubDate>
-      <guid>./tags/plantuml/</guid>
+      <guid>https://malys.github.io/tags/plantuml/</guid>
       <description></description>
     </item>
     <item>
       <title>Chrome</title>
-      <link>./tags/chrome/</link>
+      <link>https://malys.github.io/tags/chrome/</link>
       <pubDate>Mon, 12 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/chrome/</guid>
+      <guid>https://malys.github.io/tags/chrome/</guid>
       <description></description>
     </item>
     <item>
       <title>Same-Site</title>
-      <link>./tags/same-site/</link>
+      <link>https://malys.github.io/tags/same-site/</link>
       <pubDate>Mon, 12 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/same-site/</guid>
+      <guid>https://malys.github.io/tags/same-site/</guid>
       <description></description>
     </item>
     <item>
       <title>Authentication</title>
-      <link>./tags/authentication/</link>
+      <link>https://malys.github.io/tags/authentication/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/authentication/</guid>
+      <guid>https://malys.github.io/tags/authentication/</guid>
       <description></description>
     </item>
     <item>
       <title>Authorization</title>
-      <link>./tags/authorization/</link>
+      <link>https://malys.github.io/tags/authorization/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/authorization/</guid>
+      <guid>https://malys.github.io/tags/authorization/</guid>
       <description></description>
     </item>
     <item>
       <title>SAML</title>
-      <link>./tags/saml/</link>
+      <link>https://malys.github.io/tags/saml/</link>
       <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
-      <guid>./tags/saml/</guid>
+      <guid>https://malys.github.io/tags/saml/</guid>
       <description></description>
     </item>
     <item>
       <title>Java</title>
-      <link>./tags/java/</link>
+      <link>https://malys.github.io/tags/java/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/java/</guid>
+      <guid>https://malys.github.io/tags/java/</guid>
       <description></description>
     </item>
     <item>
       <title>Jee</title>
-      <link>./tags/jee/</link>
+      <link>https://malys.github.io/tags/jee/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/jee/</guid>
+      <guid>https://malys.github.io/tags/jee/</guid>
       <description></description>
     </item>
     <item>
       <title>Quarkus</title>
-      <link>./tags/quarkus/</link>
+      <link>https://malys.github.io/tags/quarkus/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/quarkus/</guid>
+      <guid>https://malys.github.io/tags/quarkus/</guid>
       <description></description>
     </item>
     <item>
       <title>Hacking</title>
-      <link>./tags/hacking/</link>
+      <link>https://malys.github.io/tags/hacking/</link>
       <pubDate>Tue, 03 Dec 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/hacking/</guid>
+      <guid>https://malys.github.io/tags/hacking/</guid>
       <description></description>
     </item>
     <item>
       <title>Resources</title>
-      <link>./tags/resources/</link>
+      <link>https://malys.github.io/tags/resources/</link>
       <pubDate>Tue, 03 Dec 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/resources/</guid>
+      <guid>https://malys.github.io/tags/resources/</guid>
       <description></description>
     </item>
     <item>
       <title>Comparative</title>
-      <link>./tags/comparative/</link>
+      <link>https://malys.github.io/tags/comparative/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/comparative/</guid>
+      <guid>https://malys.github.io/tags/comparative/</guid>
       <description></description>
     </item>
     <item>
       <title>Hotspot</title>
-      <link>./tags/hotspot/</link>
+      <link>https://malys.github.io/tags/hotspot/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/hotspot/</guid>
+      <guid>https://malys.github.io/tags/hotspot/</guid>
       <description></description>
     </item>
     <item>
       <title>Jvm</title>
-      <link>./tags/jvm/</link>
+      <link>https://malys.github.io/tags/jvm/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/jvm/</guid>
+      <guid>https://malys.github.io/tags/jvm/</guid>
       <description></description>
     </item>
     <item>
       <title>OpenJ9</title>
-      <link>./tags/openj9/</link>
+      <link>https://malys.github.io/tags/openj9/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/openj9/</guid>
+      <guid>https://malys.github.io/tags/openj9/</guid>
       <description></description>
     </item>
     <item>
       <title>Optimization</title>
-      <link>./tags/optimization/</link>
+      <link>https://malys.github.io/tags/optimization/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/optimization/</guid>
+      <guid>https://malys.github.io/tags/optimization/</guid>
       <description></description>
     </item>
     <item>
       <title>Computing</title>
-      <link>./tags/computing/</link>
+      <link>https://malys.github.io/tags/computing/</link>
       <pubDate>Mon, 07 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/computing/</guid>
+      <guid>https://malys.github.io/tags/computing/</guid>
       <description></description>
     </item>
     <item>
       <title>Quantum</title>
-      <link>./tags/quantum/</link>
+      <link>https://malys.github.io/tags/quantum/</link>
       <pubDate>Mon, 07 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/quantum/</guid>
+      <guid>https://malys.github.io/tags/quantum/</guid>
       <description></description>
     </item>
     <item>
       <title>RH-SSO</title>
-      <link>./tags/rh-sso/</link>
+      <link>https://malys.github.io/tags/rh-sso/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/rh-sso/</guid>
+      <guid>https://malys.github.io/tags/rh-sso/</guid>
       <description></description>
     </item>
     <item>
       <title>Docker</title>
-      <link>./tags/docker/</link>
+      <link>https://malys.github.io/tags/docker/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/docker/</guid>
+      <guid>https://malys.github.io/tags/docker/</guid>
       <description></description>
     </item>
     <item>
       <title>Framework</title>
-      <link>./tags/framework/</link>
+      <link>https://malys.github.io/tags/framework/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/framework/</guid>
+      <guid>https://malys.github.io/tags/framework/</guid>
       <description></description>
     </item>
     <item>
       <title>Graalvm</title>
-      <link>./tags/graalvm/</link>
+      <link>https://malys.github.io/tags/graalvm/</link>
       <pubDate>Thu, 10 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/graalvm/</guid>
+      <guid>https://malys.github.io/tags/graalvm/</guid>
       <description></description>
     </item>
     <item>
       <title>Jre</title>
-      <link>./tags/jre/</link>
+      <link>https://malys.github.io/tags/jre/</link>
       <pubDate>Mon, 19 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/jre/</guid>
+      <guid>https://malys.github.io/tags/jre/</guid>
       <description></description>
     </item>
     <item>
       <title>Scratch</title>
-      <link>./tags/scratch/</link>
+      <link>https://malys.github.io/tags/scratch/</link>
       <pubDate>Mon, 19 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/scratch/</guid>
+      <guid>https://malys.github.io/tags/scratch/</guid>
       <description></description>
     </item>
     <item>
       <title>Microcontainer</title>
-      <link>./tags/microcontainer/</link>
+      <link>https://malys.github.io/tags/microcontainer/</link>
       <pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>./tags/microcontainer/</guid>
+      <guid>https://malys.github.io/tags/microcontainer/</guid>
       <description></description>
     </item>
     <item>
       <title>Certificate</title>
-      <link>./tags/certificate/</link>
+      <link>https://malys.github.io/tags/certificate/</link>
       <pubDate>Sun, 19 Aug 2018 00:00:00 +0000</pubDate>
-      <guid>./tags/certificate/</guid>
+      <guid>https://malys.github.io/tags/certificate/</guid>
       <description></description>
     </item>
     <item>
       <title>Security</title>
-      <link>./tags/security/</link>
+      <link>https://malys.github.io/tags/security/</link>
       <pubDate>Sun, 19 Aug 2018 00:00:00 +0000</pubDate>
-      <guid>./tags/security/</guid>
+      <guid>https://malys.github.io/tags/security/</guid>
       <description></description>
     </item>
     <item>
       <title>Ssl</title>
-      <link>./tags/ssl/</link>
+      <link>https://malys.github.io/tags/ssl/</link>
       <pubDate>Sun, 19 Aug 2018 00:00:00 +0000</pubDate>
-      <guid>./tags/ssl/</guid>
+      <guid>https://malys.github.io/tags/ssl/</guid>
       <description></description>
     </item>
     <item>
       <title>Cryptography</title>
-      <link>./tags/cryptography/</link>
+      <link>https://malys.github.io/tags/cryptography/</link>
       <pubDate>Thu, 19 Apr 2018 00:00:00 +0000</pubDate>
-      <guid>./tags/cryptography/</guid>
+      <guid>https://malys.github.io/tags/cryptography/</guid>
       <description></description>
     </item>
     <item>
       <title>Tools</title>
-      <link>./tags/tools/</link>
+      <link>https://malys.github.io/tags/tools/</link>
       <pubDate>Thu, 19 Apr 2018 00:00:00 +0000</pubDate>
-      <guid>./tags/tools/</guid>
+      <guid>https://malys.github.io/tags/tools/</guid>
       <description></description>
     </item>
   </channel>
