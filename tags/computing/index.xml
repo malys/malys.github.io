@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>computing on Malys | Portfolio</title>
-    <link>https://malys.github.io/tags/computing/</link>
-    <description>Recent content in computing on Malys | Portfolio</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Mon, 07 Oct 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://malys.github.io/tags/computing/index.xml" rel="self" type="application/rss+xml" />
+    <title>Computing on Malys | Software Architect &amp; Open Source Builder</title>
+    <link>./tags/computing/</link>
+    <description>Recent content in Computing on Malys | Software Architect &amp; Open Source Builder</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 07 Oct 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="./tags/computing/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Quantum computing resources</title>
-      <link>https://malys.github.io/blog/quantum-ressources/</link>
+      <link>./blog/quantum-ressources/</link>
       <pubDate>Mon, 07 Oct 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://malys.github.io/blog/quantum-ressources/</guid>
-      <description>Tools and web resources about quantum computing.
-Libraries Blog  ToutEstQuantique  Videos  No Limit Secu - audio  Awesome  </description>
+      <guid>./blog/quantum-ressources/</guid>
+      <description>&lt;p&gt;Tools and web resources about quantum computing.&lt;/p&gt;&#xA;&lt;h2 id=&#34;libraries&#34;&gt;Libraries&lt;/h2&gt;&#xA;&lt;h3 id=&#34;blog&#34;&gt;Blog&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://toutestquantique.fr/&#34;&gt;ToutEstQuantique&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;videos&#34;&gt;Videos&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.nolimitsecu.fr/informatique-quantique/&#34;&gt;No Limit Secu&lt;/a&gt; - &lt;a href=&#34;https://www.nolimitsecu.fr/wp-content/uploads/NoLimistSecu-Informatique-Quantique-avec-Renaud-Lifchitz.mp3&#34;&gt;audio&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;awesome&#34;&gt;Awesome&lt;/h3&gt;&#xA;&lt;iframe  style=&#34;border: 0; width: 100%; height: 1000px;&#34; src=&#34;https://awesomelists.top/#/repos/desireevl/awesome-quantum-computing&#34;&gt;&lt;/iframe&gt;</description>
     </item>
-    
   </channel>
 </rss>

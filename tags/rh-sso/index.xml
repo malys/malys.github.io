@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>RH-SSO on Malys | Portfolio</title>
-    <link>https://malys.github.io/tags/rh-sso/</link>
-    <description>Recent content in RH-SSO on Malys | Portfolio</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 19 Sep 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://malys.github.io/tags/rh-sso/index.xml" rel="self" type="application/rss+xml" />
+    <title>RH-SSO on Malys | Software Architect &amp; Open Source Builder</title>
+    <link>./tags/rh-sso/</link>
+    <description>Recent content in RH-SSO on Malys | Software Architect &amp; Open Source Builder</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 19 Sep 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="./tags/rh-sso/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Keycloak for advanced developers</title>
-      <link>https://malys.github.io/blog/keycloak-for-advanced-developers/</link>
+      <link>./blog/keycloak-for-advanced-developers/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://malys.github.io/blog/keycloak-for-advanced-developers/</guid>
-      <description>Keycloak / OIDC presentation.
-Slides   </description>
+      <guid>./blog/keycloak-for-advanced-developers/</guid>
+      <description>&lt;p&gt;Keycloak / OIDC presentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;slides&#34;&gt;Slides&lt;/h2&gt;&#xA;&lt;div class=&#34;shortcode-iframe-wrapper&#34;&gt;&#xA;    &lt;iframe  class=&#34;shortcode-iframe&#34;  style=&#34;border: 0; width: 100%; height: 600px;&#34; src=&#34;https://malys.github.io/keycloak-slides/#/&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;</description>
     </item>
-    
   </channel>
 </rss>

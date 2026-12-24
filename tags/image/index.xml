@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>image on Malys | Portfolio</title>
-    <link>https://malys.github.io/tags/image/</link>
-    <description>Recent content in image on Malys | Portfolio</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://malys.github.io/tags/image/index.xml" rel="self" type="application/rss+xml" />
+    <title>Image on Malys | Software Architect &amp; Open Source Builder</title>
+    <link>./tags/image/</link>
+    <description>Recent content in Image on Malys | Software Architect &amp; Open Source Builder</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="./tags/image/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>OIDC for static resources</title>
-      <link>https://malys.github.io/blog/protected-static-resources/</link>
+      <link>./blog/protected-static-resources/</link>
       <pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://malys.github.io/blog/protected-static-resources/</guid>
-      <description>OIDC for static resources
-OIDC for static resources Use case SPA consummes Rest API in the same business domain.</description>
+      <guid>./blog/protected-static-resources/</guid>
+      <description>&lt;p&gt;OIDC for static resources&lt;/p&gt;&#xA;&lt;h2 id=&#34;oidc-for-static-resources&#34;&gt;OIDC for static resources&lt;/h2&gt;&#xA;&lt;h3 id=&#34;use-case&#34;&gt;Use case&lt;/h3&gt;&#xA;&lt;img class=&#34;special-img-class&#34; style=&#34;width:40%&#34; src=&#34;./images/ConsumeProtectedStaticResourceUC.png&#34; /&gt;&#xA;&lt;p&gt;SPA consummes Rest API in the &lt;strong&gt;same business domain&lt;/strong&gt;.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>
