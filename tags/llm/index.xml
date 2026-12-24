@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Llm on Malys | Software Architect &amp; Open Source Builder</title>
+    <link>https://malys.github.io/tags/llm/</link>
+    <description>Recent content in Llm on Malys | Software Architect &amp; Open Source Builder</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://malys.github.io/tags/llm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Prompting techniques: a practical cheat sheet</title>
+      <link>https://malys.github.io/blog/prompting-techniques/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://malys.github.io/blog/prompting-techniques/</guid>
+      <description>&lt;p&gt;The same model gives very different answers depending on how the question is asked.&#xA;This cheat sheet lists the prompting techniques I use most, from the simplest to the most expensive, with a short example for each.&#xA;Every technique has a longer entry in the &lt;a href=&#34;https://malys.github.io/glossary/&#34;&gt;glossary&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

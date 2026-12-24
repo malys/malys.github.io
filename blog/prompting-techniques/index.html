@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompting techniques: a practical cheat sheet | Malys</title>
+<meta name="description" content="The same model gives very different answers depending on how the question is asked. This cheat sheet lists the prompting techniques I use most, from the …">
+<meta name="author" content="Malys">
+<meta name="theme-color" content="#0d1117">
+<link rel="canonical" href="https://malys.github.io/blog/prompting-techniques/">
+<link rel="alternate" hreflang="en" href="https://malys.github.io/blog/prompting-techniques/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Malys">
+<meta property="og:title" content="Prompting techniques: a practical cheat sheet | Malys">
+<meta property="og:description" content="The same model gives very different answers depending on how the question is asked. This cheat sheet lists the prompting techniques I use most, from the …">
+<meta property="og:url" content="https://malys.github.io/blog/prompting-techniques/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://malys.github.io/images/og-card.png">
+<meta name="twitter:card" content="summary">
+<link rel="preload" href="/fonts/BwNistaInt-xBd.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/css/style.min.e233c0d99fdc2326d68d0284625a8abe90589a26df29f9b0a3b9aed248a438e1.css" integrity="sha256-4jPA2Z/cIybWjQKEYlqKvpBYmibfKfmwo7mu0kikOOE=">
+<link rel="icon" href="/images/favicon.png" type="image/png">
+</head>
+<body class="is-blog">
+  <a class="skip-link" href="#main">Skip to content</a><header class="site-header" id="site-header">
+  <div class="container">
+    <a class="brand" href="/"><img src="/images/logo.png" alt="Malys — Home" width="69" height="36"></a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <ul class="nav" id="site-nav">
+      <li><a href="/projects/">Projects</a></li>
+      <li><a href="/blog/" aria-current="page">Blog</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/search/">Search</a></li>
+      <li><a class="lang-switch" href="/fr/" hreflang="fr" lang="fr" aria-label="Version française">FR</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+
+<section class="page-header">
+  <div class="container">
+    <span class="kicker">Blog</span>
+    <h1>Prompting techniques: a practical cheat sheet</h1>
+    
+    <div class="page-meta"><span><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> <time datetime="2026-12-24">December 24, 2026</time></span><span><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> 3 min read</span></div>
+  </div>
+</section>
+
+<article class="article">
+  <div class="container">
+    <div class="prose"><p>The same model gives very different answers depending on how the question is asked.
+This cheat sheet lists the prompting techniques I use most, from the simplest to the most expensive, with a short example for each.
+Every technique has a longer entry in the <a href="/glossary/">glossary</a>.</p>
+<h2 id="set-the-frame">Set the frame</h2>
+<p>These three are not alternatives: a good prompt usually combines them.</p>
+<table>
+  <thead>
+      <tr>
+          <th>Technique</th>
+          <th>What you give the model</th>
+          <th>Example</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><a href="/glossary/#system-prompting">System prompting</a></td>
+          <td>The context and the goal of the task.</td>
+          <td>&ldquo;You review pull requests for a Java team. Report only bugs.&rdquo;</td>
+      </tr>
+      <tr>
+          <td><a href="/glossary/#role-prompting">Role prompting</a></td>
+          <td>An identity that orients style and expertise.</td>
+          <td>&ldquo;You are a security architect.&rdquo;</td>
+      </tr>
+      <tr>
+          <td><a href="/glossary/#contextual-prompting">Contextual prompting</a></td>
+          <td>Details and background specific to this request.</td>
+          <td>&ldquo;The service runs on Kubernetes behind Keycloak.&rdquo;</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="show-or-do-not-show-examples">Show, or do not show, examples</h2>
+<p><strong><a href="/glossary/#zero-shot-prompting">Zero-shot</a></strong>: no example, only the instruction. It needs a capable model and a well-formed prompt.</p>
+<pre tabindex="0"><code>Classify the text as neutral, negative or positive.
+Text: I think the holidays will be fine.
+Sentiment:
+</code></pre><p><strong><a href="/glossary/#few-shot-prompting">Few-shot</a></strong>: one or two well-chosen examples before the real question. Use it when the format or the vocabulary matters more than general knowledge.</p>
+<pre tabindex="0"><code>A &#34;whatpu&#34; is a small furry animal from Tanzania.
+Example: We saw these very cute whatpus in Africa.
+To &#34;farduddle&#34; means to jump up and down very fast.
+Example:
+</code></pre><h2 id="make-the-model-reason">Make the model reason</h2>
+<p><strong><a href="/glossary/#chain-of-thought-prompting">Chain-of-thought</a></strong> (CoT): ask for the intermediate steps before the answer. It improves arithmetic, logic and planning tasks. &ldquo;Let&rsquo;s think step by step&rdquo; is the zero-shot form; worked examples are the few-shot form.</p>
+<p><strong><a href="/glossary/#step-back-prompting">Step-back prompting</a></strong>: first ask a more general question (the principle, the concept), then use that answer to solve the specific problem.</p>
+<p><strong><a href="/glossary/#self-consistency-prompting">Self-consistency</a></strong>: run the same chain-of-thought prompt several times with some randomness, then keep the most frequent answer. More calls, fewer errors.</p>
+<p><strong><a href="/glossary/#tree-of-thoughts-prompting">Tree of thoughts</a></strong> (ToT): explore several reasoning paths in parallel and drop the ones that fail.</p>
+<pre tabindex="0"><code>Imagine three different experts answer this question.
+Each expert writes one step of their reasoning and shares it with the group.
+Then all experts go to the next step.
+If an expert realises they are wrong, they leave.
+The question is...
+</code></pre><h2 id="let-the-model-act">Let the model act</h2>
+<p><strong><a href="/glossary/#reason-and-act-prompting">ReAct</a></strong> (Reason and Act): the model alternates reasoning and actions. It thinks, calls a tool, reads the result and decides what to do next. This loop is the core of most <a href="/glossary/#agent">agents</a>.</p>
+<p><img src="/images/glossary/react.webp" alt="ReAct" loading="lazy" decoding="async"></p>
+<p><strong><a href="/glossary/#function-calling">Function calling</a></strong>: you declare functions with a schema; the model chooses which one to call and with which parameters; your code executes it.</p>
+<p><strong><a href="/glossary/#retrieval-augmented-generation">Retrieval-Augmented Generation</a></strong> (RAG): retrieve relevant documents first and put them in the prompt. Answers stay factual and up to date, and hallucinations drop.</p>
+<h2 id="which-one-to-choose">Which one to choose</h2>
+<ol>
+<li>Start with <strong>system + role + context</strong> and a zero-shot instruction.</li>
+<li>The format is wrong: add <strong>few-shot</strong> examples.</li>
+<li>The reasoning is wrong: add <strong>chain-of-thought</strong>, then <strong>self-consistency</strong> if errors remain.</li>
+<li>The model lacks knowledge: use <strong>RAG</strong>.</li>
+<li>The task needs actions: use <strong>function calling</strong>, then <strong>ReAct</strong>. At that point, read <a href="/blog/securing-llm-agents-and-mcp/">Securing LLM agents and MCP servers</a> first.</li>
+</ol>
+<p>Each step up costs more tokens and latency. Stop at the first one that gives the result you need.</p>
+<h2 id="references">References</h2>
+<ul>
+<li><a href="https://www.promptingguide.ai/techniques" target="_blank" rel="noopener">Prompt Engineering Guide</a></li>
+<li><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">Anthropic: Building effective agents</a></li>
+</ul></div>
+    
+    <div class="post-tags"><ul class="tags"><li style="padding:0;border:0;background:none"><a class="tag" href="/tags/ai/">ai</a></li><li style="padding:0;border:0;background:none"><a class="tag" href="/tags/prompting/">prompting</a></li><li style="padding:0;border:0;background:none"><a class="tag" href="/tags/llm/">llm</a></li></ul></div>
+    
+    
+    <nav class="post-nav" aria-label="Posts">
+      <a class="prev" href="/blog/securing-llm-agents-and-mcp/"><small><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Previous</small>Securing LLM agents and MCP servers</a>
+      
+    </nav>
+    
+  </div>
+</article>
+
+  </main><footer class="site-footer">
+  <div class="container">
+    <p class="mb-0" style="margin:0">© 2026 Malys</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/malys" rel="noopener me"><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/sylvain-malnuit-78368467/" rel="noopener me"><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+      <a href="/blog/index.xml"><svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>RSS</a>
+    </nav>
+  </div>
+</footer>
+<script src="/js/script.min.f7d7d84e070a8f50f59d90fbf6bad033d4cfc6d1256a6561ae68c21ff94e23c6.js" integrity="sha256-99fYTgcKj1D1nZD79rrQM9TPxtElamVhrmjCH/lOI8Y=" defer></script>
+<script data-goatcounter="https://malys.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

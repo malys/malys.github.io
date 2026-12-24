@@ -6,8 +6,22 @@
     <description>Recent content in Blog on Malys | Software Architect &amp; Open Source Builder</description>
     <generator>Hugo</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Jun 2021 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://malys.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Prompting techniques: a practical cheat sheet</title>
+      <link>https://malys.github.io/blog/prompting-techniques/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://malys.github.io/blog/prompting-techniques/</guid>
+      <description>&lt;p&gt;The same model gives very different answers depending on how the question is asked.&#xA;This cheat sheet lists the prompting techniques I use most, from the simplest to the most expensive, with a short example for each.&#xA;Every technique has a longer entry in the &lt;a href=&#34;https://malys.github.io/glossary/&#34;&gt;glossary&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Securing LLM agents and MCP servers</title>
+      <link>https://malys.github.io/blog/securing-llm-agents-and-mcp/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://malys.github.io/blog/securing-llm-agents-and-mcp/</guid>
+      <description>&lt;p&gt;An LLM agent is a program that decides on its own which tools to call and with which parameters.&#xA;The &lt;a href=&#34;https://malys.github.io/glossary/#model-context-protocol&#34;&gt;Model Context Protocol&lt;/a&gt; (MCP) makes it easy to plug tools, data sources and services into that loop.&#xA;That is exactly what makes it an attractive target: every tool description, every document and every token becomes part of the attack surface.&lt;/p&gt;&#xA;&lt;p&gt;This post is the checklist I use when I review an agent platform.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OIDC for static resources</title>
       <link>https://malys.github.io/blog/protected-static-resources/</link>

@@ -2,14 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://malys.github.io/tags/image/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <loc>https://malys.github.io/tags/ai/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://malys.github.io/tags/keycloak/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <loc>https://malys.github.io/tags/architecture/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/tags/llm/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://malys.github.io/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr-FR"
@@ -21,14 +24,26 @@
                 href="https://malys.github.io/"
                 />
   </url><url>
-    <loc>https://malys.github.io/blog/protected-static-resources/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <loc>https://malys.github.io/tags/mcp/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://malys.github.io/tags/static/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <loc>https://malys.github.io/tags/oauth/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/tags/prompting/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/blog/prompting-techniques/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/blog/securing-llm-agents-and-mcp/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/tags/security/</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://malys.github.io/tags/</loc>
-    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr-FR"
@@ -40,8 +55,17 @@
                 href="https://malys.github.io/tags/"
                 />
   </url><url>
-    <loc>https://malys.github.io/tags/architecture/</loc>
-    <lastmod>2021-05-07T00:00:00+00:00</lastmod>
+    <loc>https://malys.github.io/tags/image/</loc>
+    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/tags/keycloak/</loc>
+    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/blog/protected-static-resources/</loc>
+    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://malys.github.io/tags/static/</loc>
+    <lastmod>2021-06-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://malys.github.io/blog/plantuml-diagram/</loc>
     <lastmod>2021-05-07T00:00:00+00:00</lastmod>
@@ -167,9 +191,6 @@
     <lastmod>2018-08-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://malys.github.io/blog/cryptography-glossary/</loc>
-    <lastmod>2018-08-19T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://malys.github.io/tags/security/</loc>
     <lastmod>2018-08-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://malys.github.io/tags/ssl/</loc>
